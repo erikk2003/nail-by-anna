@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
             heroButton: "Ամրագրել այցը",
             heroNote: "YOUR BEAUTY, OUR PASSION",
             heroSideText: "ԳԵՂԵՑԿՈՒԹՅՈՒՆ՝ ՅՈՒՐԱՔԱՆՉՅՈՒՐ ՄԱՆՐՈՒՔՈՒՄ",
-            scrollDown: "ԻՋԻՐ ՆԵՐՔԵՎ",
+            scrollDown: "Շարունակիր ներքև",
             heroSideTextMobile: "ԳԵՂԵՑԿՈՒԹՅՈՒՆ՝ ՅՈՒՐԱՔԱՆՉՅՈՒՐ ՄԱՆՐՈՒՔՈՒՄ",
 
             aboutEyebrow: "ABOUT THE STUDIO",
