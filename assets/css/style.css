@@ -291,10 +291,11 @@ h1 em, h2 em {
     min-height: 760px;
     padding: 150px 8% 80px;
     display: grid;
-    grid-template-columns: .9fr 1.1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
-    gap: 7%;
+    gap: 40px;
     background: var(--cream);
+    position: relative;
 }
 
 .hero-content {
@@ -302,8 +303,8 @@ h1 em, h2 em {
 }
 
 .hero h1 {
-    font-size: clamp(55px, 6vw, 88px);
-    line-height: .98;
+    font-size: clamp(32px, 3.5vw, 48px);
+    line-height: 1.08;
     margin-bottom: 28px;
 }
 
@@ -1160,5 +1161,24 @@ html {
 @media (max-width: 600px) {
     .preloader-art img {
         object-fit: cover;
+    }
+}
+@media (min-width: 851px) and (max-width: 1100px) {
+    .hero {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        gap: 30px;
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .hero-content {
+        min-width: 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+        line-height: 1.15;
+        letter-spacing: -1.5px;
+        overflow-wrap: anywhere;
     }
 }
